@@ -1,0 +1,61 @@
+HTML. {
+    font-size: 8pt;
+}
+
+Body {
+    margin: 0;
+    padding: 0;
+    font font-family: white-space:
+}
+
+.wrap {
+    padding: 16px;
+}
+
+h2 {
+    background: red;
+}
+
+a {
+    background: orange;
+}
+
+.d1,
+.a1 {
+    display: inline-block;
+    border: 2px;
+    margin: 12px;
+    padding: 10px;
+    background: purple;
+    width: 180px;
+    height: 80px;
+    margin-top: 80px;
+}
+
+.radius-box {
+    background-color: brown;
+    width: 200px;
+    color: coral;
+    display: grid;
+    place-items: center;
+    border-radius: 94px;
+}
+
+.left {
+    text-align: left;
+}
+
+.center {
+    text-align: center;
+}
+
+.right {
+    text-align: right;
+}
+.h1 {
+    font-size: 3rem;
+}
+h2. {
+    font-size: 2rem;
+}
+h3. {font-size: 1.5rem;}
